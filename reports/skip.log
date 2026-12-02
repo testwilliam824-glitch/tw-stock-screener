@@ -115,3 +115,4 @@
 [2026-11-27] 跳過：官方資料非今日（ERR:Expecting value: line 1 column 1 (char 0)）。
 [2026-11-28] 跳過：官方資料非今日（ERR:Expecting value: line 1 column 1 (char 0)）。
 [2026-12-01] 跳過：官方資料非今日（ERR:HTTPSConnectionPool(host='www.twse.com.tw', port=443): Read timed out. (read timeout=20)）。
+[2026-12-02] 跳過：官方資料非今日（ERR:Expecting value: line 1 column 1 (char 0)）。
